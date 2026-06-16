@@ -1,0 +1,6 @@
+{
+  "tickers": ["IBM", "GOOG", "META", "AMZN"],
+  "target_week_end": "2026-06-15",
+  "previous_week_end": "2026-06-08",
+  "description": "1-week candlestick comparison analysis"
+}

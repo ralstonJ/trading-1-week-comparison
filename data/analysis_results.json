@@ -1,0 +1,66 @@
+{
+  "IBM": {
+    "old_open": 322.54998779296875,
+    "old_close": 284.8399963378906,
+    "old_high": 332.4599914550781,
+    "old_low": 281.07000732421875,
+    "old_range": 51.389984130859375,
+    "new_open": 286.44000244140625,
+    "new_close": 272.239990234375,
+    "new_high": 290.5,
+    "new_low": 266.5,
+    "new_range": 24.0,
+    "is_bigger": false,
+    "criteria_met": [],
+    "price_change_pct": -4.423538219881489
+  },
+  "GOOG": {
+    "old_open": 362.2669604077203,
+    "old_close": 357.944580078125,
+    "old_high": 369.4696263235471,
+    "old_low": 343.42332070127486,
+    "old_range": 26.046305622272257,
+    "new_open": 365.989990234375,
+    "new_close": 367.1099853515625,
+    "new_high": 370.6499938964844,
+    "new_low": 364.6499938964844,
+    "new_range": 6.0,
+    "is_bigger": true,
+    "criteria_met": [
+      "bullish_momentum"
+    ],
+    "price_change_pct": 2.5605654572104593
+  },
+  "META": {
+    "old_open": 591.4518070058346,
+    "old_close": 566.4549560546875,
+    "old_high": 597.076598494671,
+    "old_low": 556.4942175611765,
+    "old_range": 40.582380933494505,
+    "new_open": 579.3630388626744,
+    "new_close": 592.930419921875,
+    "new_high": 600.71324543334,
+    "new_low": 578.7635578735556,
+    "new_range": 21.94968755978448,
+    "is_bigger": true,
+    "criteria_met": [
+      "bullish_momentum"
+    ],
+    "price_change_pct": 4.673886879123971
+  },
+  "AMZN": {
+    "old_open": 266.2900085449219,
+    "old_close": 246.02999877929688,
+    "old_high": 266.6300048828125,
+    "old_low": 245.77999877929688,
+    "old_range": 20.850006103515625,
+    "new_open": 246.67999267578125,
+    "new_close": 238.5500030517578,
+    "new_high": 250.42999267578125,
+    "new_low": 233.58999633789062,
+    "new_range": 16.839996337890625,
+    "is_bigger": false,
+    "criteria_met": [],
+    "price_change_pct": -3.0402779192179126
+  }
+}
